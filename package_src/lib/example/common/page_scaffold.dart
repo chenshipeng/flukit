@@ -1,14 +1,14 @@
-import 'package:flukit/flukit.dart';
+import 'package:flukit_plus/flukit.dart';
 import 'package:flutter/material.dart';
 
 class PageScaffold extends StatefulWidget {
   const PageScaffold({
-    Key? key,
+    super.key,
     required this.title,
     required this.body,
     this.padding = false,
     this.showLog = false,
-  }) : super(key: key);
+  });
 
   final String title;
   final Widget body;
@@ -59,7 +59,7 @@ class _PageScaffoldState extends State<PageScaffold> {
     );
   }
 
-  wBody() {
+  Widget wBody() {
     return widget.padding
         ? Padding(
             padding: const EdgeInsets.all(16.0),
@@ -102,14 +102,14 @@ class Page {
         body: widget,
       );
       widget = LogListenerScope(
-        child: widget,
         logEmitter: getGlobalLogEmitter(),
+        child: widget,
       );
     } else if (showLog) {
       widget = VerticalLogPanel(child: widget);
       widget = LogListenerScope(
-        child: widget,
         logEmitter: getGlobalLogEmitter(),
+        child: widget,
       );
     }
     return widget;
@@ -125,9 +125,9 @@ class Page {
 
 class ListPage extends StatelessWidget {
   const ListPage({
-    Key? key,
+    super.key,
     required this.children,
-  }) : super(key: key);
+  });
 
   final List<Page> children;
 

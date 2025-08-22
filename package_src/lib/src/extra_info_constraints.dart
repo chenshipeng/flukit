@@ -1,4 +1,4 @@
-import 'package:flukit/flukit.dart';
+import 'package:flukit_plus/flukit.dart';
 import 'package:flutter/widgets.dart';
 
 /// A box constraints with extra information.
@@ -32,6 +32,6 @@ class ExtraInfoBoxConstraints<T> extends BoxConstraints {
 
   @override
   int get hashCode {
-    return hashValues(super.hashCode, extra);
+    return Object.hash(super.hashCode, extra);
   }
 }

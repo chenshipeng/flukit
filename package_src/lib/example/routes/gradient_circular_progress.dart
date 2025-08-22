@@ -1,6 +1,6 @@
 import 'dart:math';
 import 'package:flutter/material.dart';
-import 'package:flukit/flukit.dart';
+import 'package:flukit_plus/flukit.dart';
 
 class GradientCircularProgressRoute extends StatefulWidget {
   const GradientCircularProgressRoute({Key? key}) : super(key: key);
@@ -19,7 +19,7 @@ class GradientCircularProgressRouteState
   void initState() {
     super.initState();
     _animationController =
-        AnimationController(vsync: this, duration: Duration(seconds: 3));
+        AnimationController(vsync: this, duration: const Duration(seconds: 3));
     _animationController.forward();
   }
 

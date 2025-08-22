@@ -1,8 +1,7 @@
 import 'dart:async';
-import 'dart:math';
-import 'package:flukit/flukit.dart';
+import 'package:flukit_plus/flukit.dart';
 import 'package:flutter/material.dart' hide Page;
-import 'package:flukit/example/example.dart';
+import 'package:flukit_plus/example/example.dart';
 
 void main() {
   final logEmitter = getGlobalLogEmitter();
@@ -32,12 +31,11 @@ void main() {
 }
 
 class MyApp extends StatelessWidget {
-  const MyApp({Key? key}) : super(key: key);
+  const MyApp({super.key});
   @override
   Widget build(BuildContext context) {
     return LayoutBuilder(builder: (context, constraints) {
-      final routesMap= mapRoutes(getRoutes());
-      final maxWidth = min(constraints.maxWidth, 500.0);
+      final routesMap = mapRoutes(getRoutes());
       return MaterialApp(
         title: 'Flukit',
         theme: ThemeData(
@@ -59,11 +57,10 @@ class MyApp extends StatelessWidget {
 }
 
 class MyHomePage extends StatefulWidget {
-
   const MyHomePage({
-    Key? key,
+    super.key,
     required this.title,
-  }) : super(key: key);
+  });
 
   final String title;
 
@@ -72,8 +69,8 @@ class MyHomePage extends StatefulWidget {
 }
 
 //防止热更新失效，我们不定义为静态变量
-List<Page> getRoutes(){
-  return  [
+List<Page> getRoutes() {
+  return [
     Page("AfterLayout", const AfterLayoutRoute(), showLog: true),
     Page(
       "AccurateSizedBox",
@@ -103,7 +100,7 @@ List<Page> getRoutes(){
     ),
     Page("PullRefresh", const PullRefreshRoute(), padding: false),
 
-    Page("Quick Scrollbar", const QuickScrollbarRoute(),padding: false),
+    Page("Quick Scrollbar", const QuickScrollbarRoute(), padding: false),
     Page("Swiper", const SwiperRoute()),
     Page("Swiper Style", const SwiperStyleRoute()),
     Page("ScaleView", const ScaleViewRoute(), padding: false),
@@ -123,12 +120,11 @@ List<Page> getRoutes(){
       padding: false,
     ),
     Page("SlideTransitionX", const SlideTransitionXRoute()),
-    Page("TurnBox", TurnBoxRoute()),
+    Page("TurnBox", const TurnBoxRoute()),
     Page("WaterMark(水印)", const WatermarkRoute(), padding: false),
     // Page("AzListView", (ctx) => QuickSelectListViewRoute()),
   ];
 }
-
 
 class _MyHomePageState extends State<MyHomePage> {
   @override

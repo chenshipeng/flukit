@@ -77,7 +77,7 @@ class _QuickScrollBarState extends State<QuickScrollbar>
   @override
   Widget build(BuildContext context) {
     ScrollController scrollController = widget.controller ??
-        PrimaryScrollController.of(context) ??
+        PrimaryScrollController.maybeOf(context) ??
         ScrollController();
 
     Widget stack = Stack(

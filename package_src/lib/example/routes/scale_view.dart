@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flukit/flukit.dart';
+import 'package:flukit_plus/flukit.dart';
 
 class ScaleViewRoute extends StatelessWidget {
   const ScaleViewRoute({Key? key}) : super(key: key);

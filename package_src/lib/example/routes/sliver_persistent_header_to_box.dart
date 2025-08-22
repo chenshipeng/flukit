@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
-import 'package:flukit/flukit.dart';
+import 'package:flukit_plus/flukit.dart';
 import '../common/index.dart';
 
 class SliverPersistentHeaderToBoxRoute extends StatelessWidget {

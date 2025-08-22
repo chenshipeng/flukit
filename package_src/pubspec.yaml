@@ -1,21 +1,22 @@
-name: flukit
-description: flukit(Flutter UI Kit), a flutter  common library which contains ScaleView, Swiper, PullRefrsh, WaterMark, GradientCircularProgressIndicator...
-version: 3.0.1
-homepage: https://github.com/flutterchina/flukit
+name: flukit_plus
+description: flukit(Flutter UI Kit) - Plus version with enhanced features. A flutter common library which contains ScaleView, Swiper, PullRefresh, WaterMark, GradientCircularProgressIndicator and more widgets.
+version: 3.1.0
+homepage: https://github.com/chenshipeng/flukit
 
 
 environment:
-  sdk: ">=2.14.0 <3.0.0"
+  sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
   flutter:
     sdk: flutter
+  vector_math: ^2.1.5
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
 
-  flutter_lints: ^1.0.0
+  flutter_lints: ^6.0.0
 
 # For information on the generic Dart part of this file, see the
 # following page: https://www.dartlang.org/tools/pub/pubspec

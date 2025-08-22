@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flukit/flukit.dart';
+import 'package:flukit_plus/flukit.dart';
 
 class QuickScrollbarRoute extends StatelessWidget {
   const QuickScrollbarRoute({Key? key}) : super(key: key);

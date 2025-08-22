@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flukit/flukit.dart';
+import 'package:flukit_plus/flukit.dart';
 
 class DoneWidgetRoute extends StatefulWidget {
   const DoneWidgetRoute({Key? key}) : super(key: key);
@@ -26,9 +26,9 @@ class _DoneWidgetRouteState extends State<DoneWidgetRoute> {
             const Text('点击屏幕'),
             Visibility(
               visible: show,
-              child: Row(
+              child: const Row(
                 mainAxisSize: MainAxisSize.min,
-                children: const [
+                children: [
                   DoneWidget(outline: true),
                   Padding(
                     padding: EdgeInsets.symmetric(horizontal: 12),

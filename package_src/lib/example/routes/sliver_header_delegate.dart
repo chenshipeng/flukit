@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart' hide Page;
-import 'package:flukit/flukit.dart';
+import 'package:flukit_plus/flukit.dart';
 import '../common/index.dart';
 
 class SliverHeaderDelegateRoute extends StatelessWidget {
@@ -112,7 +112,7 @@ class SliverHeaderDelegateRoute extends StatelessWidget {
             child: Text(
               '搜索',
               style: TextStyle(color: Colors.white),
-              textScaleFactor: 1.1,
+              textScaler: TextScaler.linear(1.1),
             ),
           ),
           suffixIcon: IconButton(

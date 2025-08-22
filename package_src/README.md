@@ -1,8 +1,32 @@
 [English](README-EN.md)|中文简体
 
-# Flukit [![Pub](https://img.shields.io/pub/v/flukit.svg?style=flat-square)](https://pub.dartlang.org/packages/flukit)
+# Flukit Plus [![Pub](https://img.shields.io/pub/v/flukit_plus.svg?style=flat-square)](https://pub.dartlang.org/packages/flukit_plus)
+
+> **增强版本** - 原项目不再维护，此版本包含增强功能和持续更新维护
 
 *flukit* （Flutter UI Kit）是一个Flutter Widget库。
+
+## 📢 重要说明
+
+原版本 `flukit` 已停止维护，此版本 `flukit_plus` 是增强版本，包含：
+- 🐛 Bug修复
+- 🚀 Flutter最新版本适配
+- ✨ 新功能添加
+- 📚 文档完善
+- 🔧 性能优化
+
+**迁移方式：**
+```yaml
+dependencies:
+  # flukit: ^3.0.1  # 旧版本
+  flukit_plus: ^3.1.0  # 新版本
+```
+
+然后将代码中的导入语句更新：
+```dart
+// import 'package:flukit/flukit.dart';  // 旧版本
+import 'package:flukit_plus/flukit.dart';  // 新版本
+```
 
 ## 组件列表
 

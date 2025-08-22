@@ -91,6 +91,7 @@ class GradientCircularProgressIndicator extends StatelessWidget {
           total: totalAngle,
           radius: radius,
           colors: _colors,
+          stops: stops,
         ),
       ),
     );
@@ -105,8 +106,8 @@ class _GradientCircularProgressPainter extends CustomPainter {
     this.radius,
     this.total = 2 * pi,
     required this.colors,
-    this.stops,
     this.value,
+    this.stops,
     this.fullColor,
   });
 

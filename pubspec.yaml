@@ -10,12 +10,14 @@ description: Flutter UI Kit
 version: 1.0.0+1
 
 environment:
-  sdk: ">=2.14.0 <3.0.0"
+  sdk: ">=3.0.0 <4.0.0"
+
+publish_to: none
 
 dependencies:
   flutter:
     sdk: flutter
-  flukit:
+  flukit_plus:
     path: package_src
 
   # The following adds the Cupertino Icons font to your application.
@@ -26,7 +28,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
 
-  flutter_lints: ^1.0.0
+  flutter_lints: ^6.0.0
 
 # For information on the generic Dart part of this file, see the
 # following page: https://www.dartlang.org/tools/pub/pubspec

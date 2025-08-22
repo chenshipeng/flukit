@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vector_math/vector_math_64.dart' as vm;
 import 'after_layout.dart';
 
 /// Scale the child from [minScale] to  [maxScale].
@@ -262,9 +263,11 @@ class _ScaleViewState extends State<ScaleView>
       child: Align(
         alignment: widget.alignment,
         child: Transform(
-          transform: Matrix4.identity()
-            ..translate(_offset.dx, _offset.dy)
-            ..scale(_scale),
+          transform: vm.Matrix4.compose(
+            vm.Vector3(_offset.dx, _offset.dy, 0),
+            vm.Quaternion.identity(),
+            vm.Vector3(_scale, _scale, 1),
+          ),
           child: Builder(builder: (_context) {
             return AfterLayout(
               callback: (ral) {
